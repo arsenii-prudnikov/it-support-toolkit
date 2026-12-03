@@ -1,0 +1,10 @@
+2026-12-01 08:00:01 INFO web: Server gestartet
+2026-12-01 08:15:22 ERROR auth: Login fehlgeschlagen für Benutzer 4711 von 192.168.1.20
+2026-12-01 08:15:40 ERROR auth: Login fehlgeschlagen für Benutzer 4712 von 192.168.1.21
+2026-12-01 09:02:11 WARNING backup: Sicherung dauert länger als 30 Minuten
+2026-12-01 09:30:00 ERROR mail: SMTP-Verbindung zu 10.0.0.5 abgelehnt (Code 554)
+2026-12-01 10:12:45 ERROR auth: Login fehlgeschlagen für Benutzer 815 von 192.168.1.33
+2026-12-01 11:00:00 CRITICAL db: Datenbank nicht erreichbar, Timeout nach 30 s
+2026-12-01 11:00:30 CRITICAL db: Datenbank nicht erreichbar, Timeout nach 31 s
+2026-12-01 12:05:09 INFO web: 1532 Anfragen verarbeitet
+diese Zeile ist kein Logformat und wird ignoriert

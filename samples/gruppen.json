@@ -1,0 +1,6 @@
+{
+  "*": ["GG_Alle_Mitarbeiter", "GG_VPN"],
+  "Buchhaltung": ["GG_Buchhaltung", "GG_DATEV"],
+  "Vertrieb": ["GG_Vertrieb", "GG_CRM"],
+  "IT": ["GG_IT", "GG_Admins_Read"]
+}

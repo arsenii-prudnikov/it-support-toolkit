@@ -1,0 +1,5 @@
+"TimeCreated";"LevelDisplayName";"ProviderName";"Id";"Message"
+"2026-12-02 07:58:12";"Fehler";"Microsoft-Windows-DNS-Client";"1014";"Timeout bei der Namensauflösung für den Namen fileserver01."
+"2026-12-02 08:03:40";"Fehler";"Microsoft-Windows-DNS-Client";"1014";"Timeout bei der Namensauflösung für den Namen fileserver01."
+"2026-12-02 09:44:00";"Kritisch";"Microsoft-Windows-Kernel-Power";"41";"Das System wurde neu gestartet, ohne dass es zuvor ordnungsgemäß heruntergefahren wurde."
+"2026-12-02 10:10:10";"Fehler";"Service Control Manager";"7000";"Der Dienst Druckwarteschlange wurde aufgrund folgenden Fehlers nicht gestartet: 1053"
