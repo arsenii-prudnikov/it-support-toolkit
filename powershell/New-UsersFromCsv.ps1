@@ -14,6 +14,9 @@
     .\New-UsersFromCsv.ps1 -Path .\ausgabe\accounts.csv -OU "OU=Mitarbeiter,DC=firma,DC=local" -WhatIf
     .\New-UsersFromCsv.ps1 -Path .\ausgabe\accounts.csv -OU "OU=Mitarbeiter,DC=firma,DC=local"
 #>
+[Diagnostics.CodeAnalysis.SuppressMessageAttribute(
+    'PSAvoidUsingConvertToSecureStringWithPlainText', '',
+    Justification = 'Das Erstpasswort kommt aus accounts.csv, muss bei der ersten Anmeldung geändert werden; die Datei wird nach der Übergabe gelöscht.')]
 [CmdletBinding(SupportsShouldProcess)]
 param(
     [Parameter(Mandatory)] [string] $Path,
